@@ -1,6 +1,6 @@
 # Healthcare Analytics Capstone
 
-A collection of Jupyter notebooks exploring health indicators, diabetes, and healthcare expenditure. The repository includes input datasets and charts alongside the analysis.
+A three-person team capstone completed during the academic phase of a Graduate Development Program delivered in partnership with the University of Chicago Harris School of Public Policy. I collaborated with two teammates to explore health indicators, diabetes, and healthcare expenditure in Jupyter. The repository includes our notebooks, input datasets, and charts.
 
 | Workstream | Explore |
 | --- | --- |
